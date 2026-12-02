@@ -1,0 +1,38 @@
+{
+ "group_order": [
+  "Health",
+  "Benign",
+  "Lung",
+  "Gastric",
+  "Gut",
+  "Breast",
+  "Thyroid",
+  "Esophagus",
+  "Ovary",
+  "Cervix"
+ ],
+ "palette": {
+  "Health": "#4E79A7",
+  "Benign": "#BAB0AC",
+  "Lung": "#E15759",
+  "Gastric": "#F28E2B",
+  "Gut": "#9C755F",
+  "Breast": "#B07AA1",
+  "Thyroid": "#59A14F",
+  "Esophagus": "#76B7B2",
+  "Ovary": "#EDC948",
+  "Cervix": "#FF9DA7"
+ },
+ "group_cn": {
+  "Health": "Healthy control",
+  "Benign": "Benign lesion",
+  "Lung": "Lung cancer",
+  "Gastric": "Gastric cancer",
+  "Gut": "Colorectal cancer",
+  "Breast": "Breast cancer",
+  "Thyroid": "Thyroid cancer",
+  "Esophagus": "Esophageal cancer",
+  "Ovary": "Ovarian cancer",
+  "Cervix": "Cervical cancer"
+ }
+}
