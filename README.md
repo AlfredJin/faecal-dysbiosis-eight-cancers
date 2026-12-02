@@ -1,6 +1,3 @@
-# faecal-dysbiosis-eight-cancers
-Shared species-level faecal dysbiosis across eight cancers is smaller than collection-era variation
-
 # Pan-cancer faecal 16S re-analysis — analysis code
 
 Code that reproduces the figures and statistical tables of a re-analysis of faecal 16S rRNA
