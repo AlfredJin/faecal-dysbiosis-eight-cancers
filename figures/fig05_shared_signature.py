@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Figure 6 | Shared species signature
+"""Figure 5 | Shared species signature
 
 Output: figures_out/Fig6_shared_signature.pdf and .png
 Inputs: results/da_species_q.csv, results/da_attenuation.csv
