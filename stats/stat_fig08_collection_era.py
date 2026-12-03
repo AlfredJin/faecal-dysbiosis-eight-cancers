@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Figure 9 | Collection-era analyses: era effect within controls, group effect within era, variance partition including era.
+"""Figure 8 | Collection-era analyses: era effect within controls, group effect within era, variance partition including era.
 
 Output: results/era_sensitivity.csv, variance_partition.csv
 Shared helpers come from common.py at the repo root.
