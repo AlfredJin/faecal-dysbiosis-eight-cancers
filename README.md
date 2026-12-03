@@ -13,7 +13,7 @@ without re-running anything.
 ```
 common.py            shared helpers: paths, palette, BH-FDR, CLR, PCoA, PERMANOVA, plot style
 config/config.json   group order, group labels and the colour of each group
-figures/             one script per figure (fig01 … fig10, figS1, figS2)
+figures/             one script per figure (fig01 … fig09, figS1, figS2, figS3)
 stats/               one script per analysis, named for the figure or table it produces
 data/README.md       which input tables are needed and what columns they carry
 run_all.sh           run every statistics script, then every figure script
@@ -68,7 +68,8 @@ bash run_all.sh
 | Fig. S1 Aitchison, prevalence | `figures/figS1_aitchison_prevalence.py` | `stats/stat_figS_supplementary.py` |
 | Fig. S2 function, core model | `figures/figS2_function_core_model.py` | `stats/stat_figS_supplementary.py` |
 | Fig. S3 differential species | `figures/figS3_da_volcano.py` | `stats/stat_fig05_differential_abundance.py` |
-| Tables 1–3, sensitivity | — | `stat_table1_table2_diagnostics.py`, `stat_table2_adjusted_r2.py`, `stat_table3.py`, `stat_sensitivity_extra.py` |
+| Tables 1, sensitivity | — | `stat_table1.py`, `stat_sensitivity_extra.py` |
+| Tables S1–S2, sensitivity | — | `stat_tableS1_tableS2_diagnostics.py`, `stat_tableS2_adjusted_r2.py`, `stat_sensitivity_extra.py` |
 
 ## What each analysis does
 
@@ -87,7 +88,7 @@ bash run_all.sh
   clinical variables and tumour markers, and adds a 1:1 propensity-matched 2023 subset, a
   2023-only evaluation and a cross-era holdout.
 * **Host phenotype** — partial Spearman correlations with laboratory variables adjusted for age,
-  sex and BMI, BH-FDR across traits, and attenuation of the cancer signal after host adjustment.
+  sex, BMI, group and year, BH-FDR across traits, and attenuation of the cancer signal after host adjustment.
 * **Era** — era effect inside controls, group effect inside each era, and the joint variance
   partition including era.
 
