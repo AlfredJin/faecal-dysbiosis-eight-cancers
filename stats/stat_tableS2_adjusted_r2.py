@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Table 2 (adjusted R2) | Ezekiel-adjusted R2 for the distance-based variance partition.
+"""Table S2 (adjusted R2) | Ezekiel-adjusted R2 for the distance-based variance partition.
 
 Output: results/variance_adjusted_r2.csv
 Shared helpers come from common.py at the repo root.
