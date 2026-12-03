@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
-"""Figure 5 | Species-level differential abundance (volcano plots)
+"""Figure S5 | Species-level differential abundance (volcano plots)
 
-Output: figures_out/Fig5_da_volcano.pdf and .png
+Output: figures_out/FigS3_da_volcano.pdf and .png
 Inputs: results/da_species_<group>.csv (one per tumour group)
 Shared helpers (paths, palette, PERMANOVA, CLR, plot style) come from common.py at the repo root.
 """
