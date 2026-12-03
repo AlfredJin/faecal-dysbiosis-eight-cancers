@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
-"""Figure 9 | Collection era versus cancer group
+"""Figure 8 | Collection era versus cancer group
 
-Output: figures_out/Fig9_era_confounding.pdf and .png
+Output: figures_out/Fig8_era_confounding.pdf and .png
 Inputs: data/meta.csv; results/era_sensitivity.csv, variance_partition.csv, permanova_vs_health_by_era.csv, alpha_group_coef.csv
 Shared helpers (paths, palette, PERMANOVA, CLR, plot style) come from common.py at the repo root.
 """
