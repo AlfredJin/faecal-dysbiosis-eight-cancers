@@ -60,14 +60,14 @@ bash run_all.sh
 | Fig. 2 alpha diversity | `figures/fig02_alpha_diversity.py` | `stats/stat_fig02_alpha_diversity.py` |
 | Fig. 3 beta diversity, variance components | `figures/fig03_beta_diversity.py` | `stats/stat_fig03_beta_diversity.py` |
 | Fig. 4 composition | `figures/fig04_composition.py` | `stats/stat_fig04_composition.py` |
-| Fig. 5 differential species | `figures/fig05_da_volcano.py` | `stats/stat_fig05_differential_abundance.py` |
-| Fig. 6 shared signature | `figures/fig06_shared_signature.py` | `stats/stat_fig05_differential_abundance.py` |
-| Fig. 7 classification | `figures/fig07_machine_learning.py` | `stats/stat_fig07_machine_learning.py`, `stat_fig07_ml_revision.py`, `stat_fig07_roc_data.py`, `stat_fig07_psm.py` |
-| Fig. 8 host phenotype | `figures/fig08_host_phenotype.py` | `stats/stat_fig08_host_phenotype.py` |
-| Fig. 9 collection era | `figures/fig09_era_confounding.py` | `stats/stat_fig09_collection_era.py` |
-| Fig. 10 inter-tumour similarity | `figures/fig10_intertumour_similarity.py` | `stats/stat_fig10_similarity.py` |
+| Fig. 5 shared signature | `figures/fig05_shared_signature.py` | `stats/stat_fig05_differential_abundance.py` |
+| Fig. 6 classification | `figures/fig06_machine_learning.py` | `stats/stat_fig06_machine_learning.py`, `stat_fig06_ml_revision.py`, `stat_fig06_roc_data.py`, `stat_fig06_psm.py` |
+| Fig. 7 host phenotype | `figures/fig07_host_phenotype.py` | `stats/stat_fig07_host_phenotype.py` |
+| Fig. 8 collection era | `figures/fig08_era_confounding.py` | `stats/stat_fig08_collection_era.py` |
+| Fig. 9 inter-tumour similarity | `figures/fig09_intertumour_similarity.py` | `stats/stat_fig09_similarity.py` |
 | Fig. S1 Aitchison, prevalence | `figures/figS1_aitchison_prevalence.py` | `stats/stat_figS_supplementary.py` |
 | Fig. S2 function, core model | `figures/figS2_function_core_model.py` | `stats/stat_figS_supplementary.py` |
+| Fig. S3 differential species | `figures/figS3_da_volcano.py` | `stats/stat_fig05_differential_abundance.py` |
 | Tables 1–3, sensitivity | — | `stat_table1_table2_diagnostics.py`, `stat_table2_adjusted_r2.py`, `stat_table3.py`, `stat_sensitivity_extra.py` |
 
 ## What each analysis does
