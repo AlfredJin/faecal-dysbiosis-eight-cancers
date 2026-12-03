@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Tables 1 and 2 | Richness shift, Ezekiel-adjusted R2 and the non-hyperglycaemic sensitivity analysis.
+"""Tables S1 and S2 | Richness shift, Ezekiel-adjusted R2 and the non-hyperglycaemic sensitivity analysis.
 
 Inputs: data/species_rel.csv, data/meta.csv, results/braycurtis.npz, results/variance_partition.csv
 Outputs: results/richness_drop_species.csv, results/variance_adjusted_r2.csv, results/sens_nonglycaemic.csv
