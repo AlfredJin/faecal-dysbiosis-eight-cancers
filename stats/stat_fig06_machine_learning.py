@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Figure 7 | Cross-validated classifiers, ROC curves, permutation importance, cancer-versus-benign models.
+"""Figure 6 | Cross-validated classifiers, ROC curves, permutation importance, cancer-versus-benign models.
 
 Output: results/ml_auc.csv, ml_roc.json, ml_importance_species.csv
 Shared helpers come from common.py at the repo root.
