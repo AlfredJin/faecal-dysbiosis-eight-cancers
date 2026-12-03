@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Figure 7 (matched subset) | 1:1 propensity-matched 2023 subset: routine clinical versus species models.
+"""Figure 6 (matched subset) | 1:1 propensity-matched 2023 subset: routine clinical versus species models.
 
 Output: results/psm_clinical.csv
 Shared helpers come from common.py at the repo root.
