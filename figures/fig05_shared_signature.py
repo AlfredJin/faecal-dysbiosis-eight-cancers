@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Figure 5 | Shared species signature
 
-Output: figures_out/Fig6_shared_signature.pdf and .png
+Output: figures_out/Fig5_shared_signature.pdf and .png
 Inputs: results/da_species_q.csv, results/da_attenuation.csv
 Shared helpers (paths, palette, PERMANOVA, CLR, plot style) come from common.py at the repo root.
 """
