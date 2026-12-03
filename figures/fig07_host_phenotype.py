@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
-"""Figure 8 | Host phenotype and the microbiome
+"""Figure 7 | Host phenotype and the microbiome
 
-Output: figures_out/Fig8_host_phenotype.pdf and .png
+Output: figures_out/Fig7_host_phenotype.pdf and .png
 Inputs: results/host_corr_r.csv, results/host_corr_q.csv, results/mets_health_trend.csv
 Shared helpers (paths, palette, PERMANOVA, CLR, plot style) come from common.py at the repo root.
 """
