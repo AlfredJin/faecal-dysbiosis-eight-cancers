@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Figure 10 | Centroid distances, pairwise PERMANOVA, effect-size correlation and cross-tumour classifier transport.
+"""Figure 9 | Centroid distances, pairwise PERMANOVA, effect-size correlation and cross-tumour classifier transport.
 
 Output: results/similarity_*.csv
 Shared helpers come from common.py at the repo root.
