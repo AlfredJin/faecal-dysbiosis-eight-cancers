@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
-"""Figure 10 | Similarity among tumour groups
+"""Figure 9 | Similarity among tumour groups
 
-Output: figures_out/Fig10_intertumour_similarity.pdf and .png
+Output: figures_out/Fig9_intertumour_similarity.pdf and .png
 Inputs: results/similarity_centroid_aitchison.csv, similarity_permanova_pairs.csv, similarity_signature_corr.csv, similarity_transfer_auc.csv
 Shared helpers (paths, palette, PERMANOVA, CLR, plot style) come from common.py at the repo root.
 """
