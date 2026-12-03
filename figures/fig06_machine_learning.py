@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Figure 6 | Classification performance
 
-Output: figures_out/Fig7_machine_learning.pdf and .png
+Output: figures_out/Fig6_machine_learning.pdf and .png
 Inputs: results/ml_rev_auc.csv, results/ml_rev_roc.json, results/ml_permutation_importance.csv
 Shared helpers (paths, palette, PERMANOVA, CLR, plot style) come from common.py at the repo root.
 """
