@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Figure 8 | Partial Spearman correlations with laboratory variables, variance partitioning, attenuation and metabolic subgroups.
+"""Figure 7 | Partial Spearman correlations with laboratory variables, variance partitioning, attenuation and metabolic subgroups.
 
 Output: results/host_corr_r.csv, host_corr_q.csv, variance_partition.csv
 Shared helpers come from common.py at the repo root.
