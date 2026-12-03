@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Figures 5 and 6 | Species-level differential abundance: CLR + OLS with HC3 standard errors, BH-FDR, effect sizes and cross-tumour consistency.
+"""Figures S3 and 5 | Species-level differential abundance: CLR + OLS with HC3 standard errors, BH-FDR, effect sizes and cross-tumour consistency.
 
 Output: results/da_species_<group>.csv, da_species_q.csv, da_species_consistency.csv
 Shared helpers come from common.py at the repo root.
