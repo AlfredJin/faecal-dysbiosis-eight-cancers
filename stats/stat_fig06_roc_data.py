@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Figure 7a,d | ROC coordinates and bootstrap intervals for the models shown in Figure 7.
+"""Figure 6a,d | ROC coordinates and bootstrap intervals for the models shown in Figure 7.
 
 Output: results/ml_rev_auc.csv, ml_rev_roc.json
 Shared helpers come from common.py at the repo root.
