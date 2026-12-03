@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Figure 7 | Classification performance
+"""Figure 6 | Classification performance
 
 Output: figures_out/Fig7_machine_learning.pdf and .png
 Inputs: results/ml_rev_auc.csv, results/ml_rev_roc.json, results/ml_permutation_importance.csv
