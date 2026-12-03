@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Table 3 | Assembled Table 3.
+"""Table 1 | Assembled Table 1.
 
 Output: results/table3_manuscript.csv
 Shared helpers come from common.py at the repo root.
