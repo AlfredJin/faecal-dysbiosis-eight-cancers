@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Figure 7 | Model ladder (species / genus / routine clinical / tumour markers), 2023-only, era holdout and matched-subset models.
+"""Figure 6 | Model ladder (species / genus / routine clinical / tumour markers), 2023-only, era holdout and matched-subset models.
 
 Output: results/ml_revision.csv, ml_2023_by_cancer.csv, ml_permutation_importance.csv
 Shared helpers come from common.py at the repo root.
